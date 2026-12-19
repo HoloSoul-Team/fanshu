@@ -1,12 +1,90 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://holosoul-team.github.io/fanshu/</loc></url>
-  <url><loc>https://holosoul-team.github.io/fanshu/guides/video-subtitles.html</loc></url>
-  <url><loc>https://holosoul-team.github.io/fanshu/guides/live-translation.html</loc></url>
-  <url><loc>https://holosoul-team.github.io/fanshu/guides/no-audio.html</loc></url>
-  <url><loc>https://holosoul-team.github.io/fanshu/en/</loc></url>
-  <url><loc>https://holosoul-team.github.io/fanshu/en/guides/video-subtitles.html</loc></url>
-  <url><loc>https://holosoul-team.github.io/fanshu/en/guides/live-translation.html</loc></url>
-  <url><loc>https://holosoul-team.github.io/fanshu/en/guides/no-audio.html</loc></url>
-  <url><loc>https://holosoul-team.github.io/fanshu/privacy.html</loc></url>
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://holosoul-team.github.io/fanshu/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://holosoul-team.github.io/fanshu/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://holosoul-team.github.io/fanshu/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://holosoul-team.github.io/fanshu/" />
+  </url>
+  <url>
+    <loc>https://holosoul-team.github.io/fanshu/guides/video-subtitles.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://holosoul-team.github.io/fanshu/guides/video-subtitles.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://holosoul-team.github.io/fanshu/en/guides/video-subtitles.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://holosoul-team.github.io/fanshu/guides/video-subtitles.html" />
+  </url>
+  <url>
+    <loc>https://holosoul-team.github.io/fanshu/guides/live-translation.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://holosoul-team.github.io/fanshu/guides/live-translation.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://holosoul-team.github.io/fanshu/en/guides/live-translation.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://holosoul-team.github.io/fanshu/guides/live-translation.html" />
+  </url>
+  <url>
+    <loc>https://holosoul-team.github.io/fanshu/guides/no-audio.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://holosoul-team.github.io/fanshu/guides/no-audio.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://holosoul-team.github.io/fanshu/en/guides/no-audio.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://holosoul-team.github.io/fanshu/guides/no-audio.html" />
+  </url>
+  <url>
+    <loc>https://holosoul-team.github.io/fanshu/guides/ipad-english.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://holosoul-team.github.io/fanshu/guides/ipad-english.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://holosoul-team.github.io/fanshu/en/guides/ipad-english.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://holosoul-team.github.io/fanshu/guides/ipad-english.html" />
+  </url>
+  <url>
+    <loc>https://holosoul-team.github.io/fanshu/guides/short-video.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://holosoul-team.github.io/fanshu/guides/short-video.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://holosoul-team.github.io/fanshu/en/guides/short-video.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://holosoul-team.github.io/fanshu/guides/short-video.html" />
+  </url>
+  <url>
+    <loc>https://holosoul-team.github.io/fanshu/en/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://holosoul-team.github.io/fanshu/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://holosoul-team.github.io/fanshu/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://holosoul-team.github.io/fanshu/" />
+  </url>
+  <url>
+    <loc>https://holosoul-team.github.io/fanshu/en/guides/video-subtitles.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://holosoul-team.github.io/fanshu/guides/video-subtitles.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://holosoul-team.github.io/fanshu/en/guides/video-subtitles.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://holosoul-team.github.io/fanshu/guides/video-subtitles.html" />
+  </url>
+  <url>
+    <loc>https://holosoul-team.github.io/fanshu/en/guides/live-translation.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://holosoul-team.github.io/fanshu/guides/live-translation.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://holosoul-team.github.io/fanshu/en/guides/live-translation.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://holosoul-team.github.io/fanshu/guides/live-translation.html" />
+  </url>
+  <url>
+    <loc>https://holosoul-team.github.io/fanshu/en/guides/no-audio.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://holosoul-team.github.io/fanshu/guides/no-audio.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://holosoul-team.github.io/fanshu/en/guides/no-audio.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://holosoul-team.github.io/fanshu/guides/no-audio.html" />
+  </url>
+  <url>
+    <loc>https://holosoul-team.github.io/fanshu/en/guides/ipad-english.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://holosoul-team.github.io/fanshu/guides/ipad-english.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://holosoul-team.github.io/fanshu/en/guides/ipad-english.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://holosoul-team.github.io/fanshu/guides/ipad-english.html" />
+  </url>
+  <url>
+    <loc>https://holosoul-team.github.io/fanshu/en/guides/short-video.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://holosoul-team.github.io/fanshu/guides/short-video.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://holosoul-team.github.io/fanshu/en/guides/short-video.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://holosoul-team.github.io/fanshu/guides/short-video.html" />
+  </url>
+  <url>
+    <loc>https://holosoul-team.github.io/fanshu/privacy.html</loc>
+  </url>
 </urlset>
