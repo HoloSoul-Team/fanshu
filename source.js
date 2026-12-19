@@ -5,6 +5,9 @@
   const origin = value => {
     if (value === 'chatgpt' || /(^|\.)chatgpt\.com$/.test(value)) return 'chatgpt';
     if (value === 'doubao' || /(^|\.)doubao\.com$/.test(value)) return 'doubao';
+    if (value === 'bing' || /(^|\.)bing\.com$/.test(value)) return 'bing';
+    if (value === 'baidu' || /(^|\.)baidu\.com$/.test(value)) return 'baidu';
+    if (value === 'toutiao' || /(^|\.)toutiao\.com$/.test(value)) return 'toutiao';
   };
   const via = origin(source) || origin(host);
   if (!via) return;
