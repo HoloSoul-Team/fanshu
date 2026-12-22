@@ -5,6 +5,7 @@
   const origin = value => {
     if (value === 'chatgpt' || /(^|\.)chatgpt\.com$/.test(value)) return 'chatgpt';
     if (value === 'doubao' || /(^|\.)doubao\.com$/.test(value)) return 'doubao';
+    if (value === 'google' || /^(www\.)?google\.(com|com\.hk|com\.tw|co\.jp|co\.uk|com\.sg|ca|de|fr|com\.au)$/.test(value)) return 'google';
     if (value === 'bing' || /(^|\.)bing\.com$/.test(value)) return 'bing';
     if (value === 'baidu' || /(^|\.)baidu\.com$/.test(value)) return 'baidu';
     if (value === 'toutiao' || /(^|\.)toutiao\.com$/.test(value)) return 'toutiao';
