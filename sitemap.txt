@@ -10,4 +10,10 @@ https://holosoul-team.github.io/fanshu/en/guides/live-translation.html
 https://holosoul-team.github.io/fanshu/en/guides/no-audio.html
 https://holosoul-team.github.io/fanshu/en/guides/ipad-english.html
 https://holosoul-team.github.io/fanshu/en/guides/short-video.html
+https://holosoul-team.github.io/fanshu/guides/idol-live.html
+https://holosoul-team.github.io/fanshu/guides/overseas-live.html
+https://holosoul-team.github.io/fanshu/guides/youtube-english.html
+https://holosoul-team.github.io/fanshu/en/guides/idol-live.html
+https://holosoul-team.github.io/fanshu/en/guides/overseas-live.html
+https://holosoul-team.github.io/fanshu/en/guides/youtube-english.html
 https://holosoul-team.github.io/fanshu/privacy.html
