@@ -1,0 +1,82 @@
+/* Independent of the marketing site so the policy also works as a standalone document. */
+:root {
+  --ink: #191937;
+  --muted: #54536c;
+  --violet: #593bac;
+  --line: #deddec;
+  --paper: #fbfaff;
+  --display: "Avenir Next", -apple-system, system-ui, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.0625rem/1.72 -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+:lang(ko) { word-break: keep-all; }
+a { color: var(--violet); text-underline-offset: .22em; }
+a:hover { text-decoration-thickness: .13em; }
+:focus-visible { outline: 3px solid var(--violet); outline-offset: 4px; }
+header, footer, .languages, .brand, .contents { display: flex; align-items: center; flex-wrap: wrap; }
+header, footer {
+  width: min(64rem, 92%);
+  margin-inline: auto;
+  padding-block: 1.15rem;
+  justify-content: space-between;
+  gap: .75rem 1.5rem;
+}
+header { border-bottom: 1px solid var(--line); }
+.brand { font: 700 1.2rem/1.2 var(--display); color: var(--ink); gap: .7rem; text-decoration: none; }
+.brand img { border-radius: 23%; }
+.languages { gap: .25rem 1.1rem; font-size: .925rem; }
+.languages a { color: var(--muted); padding: .5rem 0; text-decoration: none; }
+.languages a:hover, .languages [aria-current] { color: var(--violet); text-decoration: underline; }
+.languages [aria-current] { font-weight: 700; text-decoration-thickness: .15em; }
+main { width: min(46rem, 90%); margin: clamp(2rem, 5vw, 4.75rem) auto 3.5rem; }
+h1, h2 { margin: 0; font: 750 clamp(2rem, 5vw, 3rem)/1.2 var(--display); letter-spacing: -.025em; }
+h2 { font-size: clamp(1.3rem, 3vw, 1.57rem); line-height: 1.4; scroll-margin-top: 1rem; }
+p, ul { margin: .85rem 0 0; }
+.date, footer { color: var(--muted); font-size: .93rem; }
+.date { margin-top: .5rem; }
+.summary {
+  margin: 1.6rem 0 .8rem;
+  padding: 1.12rem 1.35rem;
+  border-left: .28rem solid var(--violet);
+  border-radius: 0 1rem 1rem 0;
+  background: #efedfc;
+  font-size: 1.1rem;
+  font-weight: 550;
+}
+.summary p { margin: 0; }
+.contents { gap: .15rem 1.25rem; font-size: .96rem; }
+.contents a { padding-block: .42rem; }
+section { margin-top: 2rem; }
+section + section { padding-top: 2rem; border-top: 1px solid var(--line); }
+ul { padding-inline-start: 1.25rem; }
+li { padding-left: .15rem; }
+li + li { margin-top: .65rem; }
+li::marker { color: var(--violet); }
+h2:target { color: var(--violet); }
+footer { border-top: 1px solid var(--line); padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
+@media (max-width: 47rem) {
+  header { width: 90%; flex-direction: column; align-items: start; padding-bottom: .65rem; }
+  .languages { width: 100%; gap: .2rem clamp(.55rem, 2.8vw, .9rem); }
+  main { font-size: 1rem; }
+  .summary { padding: 1rem; font-size: 1rem; }
+}
+@media (max-width: 22rem) {
+  .languages { font-size: .875rem; justify-content: space-between; column-gap: .43rem; }
+}
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark; --ink: #f5f3ff; --muted: #c3bed3; --violet: #c3b4ff; --line: #443e5c; --paper: #171529; }
+  .summary { background: #2a2445; }
+}
+@media print {
+  :root { --ink: black; --muted: black; --violet: black; --paper: white; }
+  nav, footer, .brand img { display: none; }
+  main { width: auto; margin: 1rem; }
+  h2 { break-after: avoid; }
+}

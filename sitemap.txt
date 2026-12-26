@@ -17,3 +17,7 @@ https://holosoul-team.github.io/fanshu/en/guides/idol-live.html
 https://holosoul-team.github.io/fanshu/en/guides/overseas-live.html
 https://holosoul-team.github.io/fanshu/en/guides/youtube-english.html
 https://holosoul-team.github.io/fanshu/privacy.html
+https://holosoul-team.github.io/fanshu/zh-Hant/privacy.html
+https://holosoul-team.github.io/fanshu/en/privacy.html
+https://holosoul-team.github.io/fanshu/ja/privacy.html
+https://holosoul-team.github.io/fanshu/ko/privacy.html

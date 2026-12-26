@@ -1,71 +1,107 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
+<!doctype html>
+<html lang="zh-Hans" id="zh-Hans">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>番薯翻译 · 隐私政策</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>隐私政策 · 番薯翻译</title>
+<meta name="description" content="语音识别和翻译在你的设备上完成。屏幕音频会在本机临时缓冲。字幕历史默认开启，最多保存最近 80 条，你可以清空记录，也可以在停止翻译后关闭保存。">
 <link rel="canonical" href="https://holosoul-team.github.io/fanshu/privacy.html">
-<style>
-  :root{ --ink:#23232E; --muted:#82829A; --accent:#7C66F0; --soft:#F0EDFE; --line:rgba(40,40,80,.08); --bg:#F8F6FF; }
-  *{ box-sizing:border-box; margin:0; padding:0; -webkit-font-smoothing:antialiased; }
-  body{ font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",system-ui,sans-serif; color:var(--ink);
-        background:linear-gradient(180deg,#FAFBFE,#F1F2F8); line-height:1.75; padding:32px 18px 80px; }
-  .wrap{ max-width:720px; margin:0 auto; background:#fff; border:1px solid var(--line);
-         border-radius:20px; padding:34px 28px; box-shadow:0 12px 30px rgba(45,40,90,.06); }
-  .brand{ display:flex; align-items:center; gap:12px; margin-bottom:6px; }
-  .brand .dot{ width:38px; height:38px; border-radius:11px;
-        background:linear-gradient(135deg,#8B79F5,#6E57E8); }
-  h1{ font-size:24px; font-weight:800; }
-  .updated{ color:var(--muted); font-size:13px; margin:4px 0 24px; }
-  h2{ font-size:17px; font-weight:700; margin:26px 0 8px; }
-  p,li{ font-size:15px; color:#3a3a46; }
-  ul{ padding-left:20px; }
-  li{ margin:4px 0; }
-  .tldr{ background:var(--soft); border-radius:14px; padding:14px 16px; margin:18px 0; font-weight:600; color:#3b2f7a; }
-  strong{ color:var(--ink); }
-  a{ color:var(--accent); }
-  .foot{ margin-top:30px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:13px; }
-</style>
+<link rel="alternate" hreflang="zh-Hans" href="https://holosoul-team.github.io/fanshu/privacy.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://holosoul-team.github.io/fanshu/zh-Hant/privacy.html">
+<link rel="alternate" hreflang="en" href="https://holosoul-team.github.io/fanshu/en/privacy.html">
+<link rel="alternate" hreflang="ja" href="https://holosoul-team.github.io/fanshu/ja/privacy.html">
+<link rel="alternate" hreflang="ko" href="https://holosoul-team.github.io/fanshu/ko/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://holosoul-team.github.io/fanshu/privacy.html">
+<link rel="icon" href="./icon.png" type="image/png">
+<script>
+// The App Store and the app share this URL. A language link is an explicit choice.
+if (!location.hash && !location.search && /^https?:$/.test(location.protocol)) {
+  for (const language of navigator.languages || [navigator.language]) {
+    const [base, ...tags] = language.toLowerCase().split('-');
+    if (base === 'zh') {
+      if (tags.includes('hant') || (!tags.includes('hans') && ['hk', 'mo', 'tw'].includes(tags[0]))) {
+        location.replace('./zh-Hant/privacy.html');
+      }
+      break;
+    }
+    if (['en', 'ja', 'ko'].includes(base)) {
+      location.replace('./' + base + '/privacy.html');
+      break;
+    }
+  }
+}
+</script>
+<link rel="stylesheet" href="./privacy.css">
 </head>
 <body>
-  <div class="wrap">
-    <div class="brand"><div class="dot"></div><h1>番薯翻译 · 隐私政策</h1></div>
-    <div class="updated">最后更新:2026-06-04</div>
-
-    <p>感谢你使用「番薯翻译」(以下简称“本应用”)。我们把隐私放在第一位。</p>
-
-    <div class="tldr">本应用不收集、不上传、不存储你的任何个人数据。语音识别与翻译全部在你的设备本地完成。</div>
-
-    <h2>我们如何处理你的数据</h2>
-    <ul>
-      <li><strong>音频</strong>:无论是屏幕广播采集的视频声音,还是麦克风采集的语音,都仅在你的设备本地、内存中实时处理,用于生成字幕。处理完即丢弃,<strong>不会被保存、不会被上传到任何服务器</strong>。</li>
-      <li><strong>识别与翻译</strong>:使用 Apple 设备端的本地语音识别与翻译能力完成,<strong>全程不联网传输你的内容</strong>。</li>
-      <li><strong>不收集个人信息</strong>:本应用不收集姓名、账号、位置、通讯录、设备标识等任何个人信息,也不含第三方分析或广告 SDK。</li>
-    </ul>
-
-    <h2>权限说明</h2>
-    <ul>
-      <li><strong>麦克风</strong>:仅用于“麦克风模式”实时识别你周围/对话中的语音。</li>
-      <li><strong>屏幕广播 / 画中画</strong>:用于采集其他 App 的视频声音并以悬浮窗显示字幕。</li>
-    </ul>
-    <p>以上数据均不离开你的设备。</p>
-
-    <h2>网络</h2>
-    <ul>
-      <li>仅在<strong>首次使用某语言</strong>时,向 Apple 下载对应的本地识别模型与翻译语言包。此过程不涉及你的音频或个人数据。</li>
-      <li>购买与“恢复购买”通过 Apple 的 App 内购买完成,由 Apple 处理交易,我们不接触你的支付信息。</li>
-    </ul>
-
-    <h2>儿童</h2>
-    <p>本应用不面向 13 岁以下儿童专门收集任何信息。</p>
-
-    <h2>政策变更</h2>
-    <p>如有更新,我们会修改本页“最后更新”日期。</p>
-
-    <h2>联系我们</h2>
-    <p>如有疑问,请联系:<a href="mailto:fanshutranslator@holosoul.cn">fanshutranslator@holosoul.cn</a></p>
-
-    <div class="foot"><a href="./">番薯翻译官网</a> · <a href="./guides/ipad-english.html">iPad 离线翻译指南</a> · © 2026 番薯翻译</div>
-  </div>
+  <header>
+    <a class="brand" href="./"><img src="./icon.png" width="40" height="40" alt="">番薯翻译</a>
+    <nav class="languages" aria-label="语言">
+      <a lang="zh-Hans" hreflang="zh-Hans" href="#zh-Hans" aria-current="page">简体中文</a>
+      <a lang="zh-Hant" hreflang="zh-Hant" href="./zh-Hant/privacy.html">繁體中文</a>
+      <a lang="en" hreflang="en" href="./en/privacy.html">English</a>
+      <a lang="ja" hreflang="ja" href="./ja/privacy.html">日本語</a>
+      <a lang="ko" hreflang="ko" href="./ko/privacy.html">한국어</a>
+    </nav>
+  </header>
+  <main>
+    <h1>隐私政策</h1>
+    <p class="date"><time datetime="2026-12-26">最后更新于 2026 年 12 月 26 日</time></p>
+    <div class="summary">
+      <p>语音识别和翻译在你的设备上完成。屏幕音频会在本机临时缓冲。字幕历史默认开启，最多保存最近 80 条，你可以清空记录，也可以在停止翻译后关闭保存。</p>
+    </div>
+    <nav class="contents" aria-label="本页内容">
+      <a href="#audio">音频与权限</a>
+      <a href="#history">清空或关闭历史</a>
+      <a href="#local">本机数据</a>
+      <a href="#services">外部服务</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+    <section aria-labelledby="audio">
+      <h2 id="audio">音频如何处理</h2>
+      <p>番薯翻译使用 Apple 提供的本机语言资源生成字幕，不会把音频、屏幕画面或字幕上传到服务器进行识别或翻译。无需注册账号。</p>
+      <ul>
+        <li><strong>麦克风。</strong>你授权并开始翻译后，App 使用麦克风采集身边的声音。你可以停止翻译，或在系统「设置」的「隐私与安全性」中打开「麦克风」，关闭番薯翻译的权限。</li>
+        <li><strong>屏幕音频。</strong>你在系统中启动屏幕广播后，广播扩展只把其他 App 的播放声音交给识别功能。它会统计收到的画面帧数和音频数据块数，不保存屏幕画面，也不使用广播中的麦克风声音生成字幕。你可以随时在系统控制中心停止广播。</li>
+        <li><strong>语音识别权限。</strong>1.1.0 的两种模式都需要系统语音识别授权，你可以在系统「设置」的「隐私与安全性」中管理「语音识别」权限。1.2.0 使用设备端识别，不再要求这项额外授权。</li>
+      </ul>
+      <p>为了让广播扩展把声音传给主 App，设备上会有一个临时文件。新音频会循环覆盖旧片段。App 不提供录音回放，字幕历史中也不保存音频。</p>
+      <p><strong>不同版本的清理方式有所不同。</strong>1.1.0 的缓冲容量约为 8 秒，停播后可能残留片段，直到被覆盖或文件被移除。1.2.0 最多可缓冲约 128 秒未读音频，已读部分逐步清零，正常停播时清零剩余部分。异常中断后可能仍有片段残留。这些秒数表示缓冲容量，不代表到时自动删除。</p>
+    </section>
+    <section aria-labelledby="history">
+      <h2 id="history">如何清空或关闭字幕历史</h2>
+      <p>「保留字幕历史」默认开启。设备上最多保留最近 80 条字幕，包括原文、已有的译文、语言和时间。超过上限时最早的记录会被替换。退出 App 或停止翻译不会自动清空历史。</p>
+      <ul>
+        <li><strong>只清空已有记录。</strong>打开「字幕历史」，点右上角的更多菜单（…），选择「清空历史」并确认。即使正在搜索，也会清空全部历史及当前字幕预览。之后的新字幕仍会保存。</li>
+        <li><strong>停止保存并清空。</strong>先停止翻译，再到 App「设置」的「字幕」区域关闭「保留字幕历史」，如有提示，请确认清空。关闭期间的新字幕不会写入历史。恢复「推荐配置」会重新开启历史记录。</li>
+      </ul>
+      <p>清空历史不会停止采音。要停止采集，请停止翻译，并确认系统屏幕广播已结束。</p>
+    </section>
+    <section aria-labelledby="local">
+      <h2 id="local">其他本机数据与分享</h2>
+      <ul>
+        <li>为记住偏好、计算每天的免费时长和排查故障，App 在本机保存语言与字幕设置、当日用量和最近最多 24 条诊断事件（如时间、广播状态和错误）。旧事件会被新事件替换。这些记录不会自动发送给我们。</li>
+        <li>只有你选择复制或分享时，选中的字幕才会交给系统剪贴板或所选应用。清空历史不会删除已复制或分享的副本。</li>
+        <li>系统备份可能包含 App 数据，具体取决于你的备份设置。清空本机历史不会删除已有备份。可查看 <a href="https://support.apple.com/zh-cn/108770">Apple 的备份说明</a>。</li>
+      </ul>
+    </section>
+    <section aria-labelledby="services">
+      <h2 id="services">语言包、购买和网站服务</h2>
+      <ul>
+        <li>首次使用或更新某种语言时，设备可能需要联网从 Apple 下载识别模型或翻译语言包。准备好后可离线识别和翻译。购买与恢复购买由 Apple 处理，我们不会收到你的支付卡信息。</li>
+        <li>App 不含广告或第三方分析 SDK。我们不专门向未满 13 岁的儿童收集个人信息。</li>
+        <li>本网站托管在 GitHub Pages。访问网页时，GitHub 会出于安全目的记录访客的 IP 地址。详见 <a href="https://docs.github.com/zh/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages 数据收集说明</a>。语言选择只在浏览器内处理。</li>
+      </ul>
+    </section>
+    <section aria-labelledby="contact">
+      <h2 id="contact">联系我们</h2>
+      <p>如有隐私问题或希望删除你通过邮件提供的信息，请联系 <a href="mailto:fanshutranslator@holosoul.cn">fanshutranslator@holosoul.cn</a>。我们会收到你的邮箱地址和你主动提供的内容，用于处理请求。请避免发送无关的字幕或录音。我们无法远程查看或清空你设备上的字幕历史。</p>
+      <p>政策调整时，我们会在本页更新内容和日期。</p>
+    </section>
+  </main>
+  <footer>
+    <a href="./">番薯翻译官网</a>
+    <a href="./guides/ipad-english.html">iPad 离线翻译指南</a>
+  </footer>
 </body>
 </html>

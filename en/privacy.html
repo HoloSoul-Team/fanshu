@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" id="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy policy · Fanshu Translator</title>
+<meta name="description" content="Speech recognition and translation run on your device. Screen audio is buffered locally. Subtitle history is on by default and keeps up to 80 recent entries. You can clear it or stop translating and turn off saving.">
+<link rel="canonical" href="https://holosoul-team.github.io/fanshu/en/privacy.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://holosoul-team.github.io/fanshu/privacy.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://holosoul-team.github.io/fanshu/zh-Hant/privacy.html">
+<link rel="alternate" hreflang="en" href="https://holosoul-team.github.io/fanshu/en/privacy.html">
+<link rel="alternate" hreflang="ja" href="https://holosoul-team.github.io/fanshu/ja/privacy.html">
+<link rel="alternate" hreflang="ko" href="https://holosoul-team.github.io/fanshu/ko/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://holosoul-team.github.io/fanshu/privacy.html">
+<link rel="icon" href="../icon.png" type="image/png">
+<link rel="stylesheet" href="../privacy.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="./"><img src="../icon.png" width="40" height="40" alt="">Fanshu Translator</a>
+    <nav class="languages" aria-label="Language">
+      <a lang="zh-Hans" hreflang="zh-Hans" href="../privacy.html#zh-Hans">简体中文</a>
+      <a lang="zh-Hant" hreflang="zh-Hant" href="../zh-Hant/privacy.html">繁體中文</a>
+      <a lang="en" hreflang="en" href="#en" aria-current="page">English</a>
+      <a lang="ja" hreflang="ja" href="../ja/privacy.html">日本語</a>
+      <a lang="ko" hreflang="ko" href="../ko/privacy.html">한국어</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Privacy policy</h1>
+    <p class="date"><time datetime="2026-12-26">Updated December 26, 2026</time></p>
+    <div class="summary">
+      <p>Speech recognition and translation run on your device. Screen audio is buffered locally. Subtitle history is on by default and keeps up to 80 recent entries. You can clear it or stop translating and turn off saving.</p>
+    </div>
+    <nav class="contents" aria-label="On this page">
+      <a href="#audio">Audio and permissions</a>
+      <a href="#history">Clear or turn off history</a>
+      <a href="#local">Local data</a>
+      <a href="#services">External services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <section aria-labelledby="audio">
+      <h2 id="audio">How Fanshu handles audio</h2>
+      <p>Fanshu uses Apple’s on-device language resources to generate subtitles. It does not upload audio, screen images or subtitles to a server for recognition or translation. You do not need an account.</p>
+      <ul>
+        <li><strong>Microphone.</strong> After you grant permission and start translating, Fanshu uses the microphone to pick up sounds around you. You can stop translating at any time. To revoke access, open your device’s Settings, go to Privacy &amp; Security → Microphone and turn off access for Fanshu.</li>
+        <li><strong>Screen Audio.</strong> When you start a system screen broadcast, the broadcast extension passes only audio playing in other apps to speech recognition. It counts video frames and blocks of audio for diagnostics. It does not save screen images or use the broadcast microphone for subtitles. You can stop broadcasting in Control Center.</li>
+        <li><strong>Speech Recognition.</strong> In version 1.1.0, both modes require separate speech recognition permission. You can manage it in your device’s Settings under Privacy &amp; Security → Speech Recognition. Version 1.2.0 uses on-device recognition without requesting that extra permission.</li>
+      </ul>
+      <p>The extension passes audio to the app through a temporary file on your device. New audio overwrites older segments as the buffer fills. Fanshu offers no recording playback and keeps no audio in subtitle history.</p>
+      <p><strong>How long can audio remain?</strong> Version 1.1.0 holds about 8 seconds of audio. Fragments may remain after a broadcast ends until they are overwritten or the file is removed. Version 1.2.0 can hold about 128 seconds of unread audio. It gradually clears audio after reading it and clears the rest when a broadcast ends normally. An unexpected interruption can leave fragments behind. These durations describe how much audio fits in the buffer. There is no fixed deletion timer.</p>
+    </section>
+    <section aria-labelledby="history">
+      <h2 id="history">How to clear or turn off subtitle history</h2>
+      <p>“Keep subtitle history” is on by default. Fanshu saves up to the last 80 entries on your device, including the original text, available translations, languages and timestamps. New entries replace the oldest ones. Stopping translation or closing the app does not erase history.</p>
+      <ul>
+        <li><strong>Clear existing entries.</strong> Open Subtitle History, tap the more menu (…) and choose the trash icon. Confirm to clear all entries and the current preview, even during a search. New subtitles will still be saved.</li>
+        <li><strong>Turn off saving and clear history.</strong> Stop translating first. In the app, go to Settings → Subtitles, turn off “Keep subtitle history” and confirm if prompted. New subtitles will stay out of history while this setting is off. Restoring recommended settings turns it back on.</li>
+      </ul>
+      <p>Clearing history does not stop audio capture. To stop capture, stop translating and make sure the system screen broadcast has ended.</p>
+    </section>
+    <section aria-labelledby="local">
+      <h2 id="local">Other local data and sharing</h2>
+      <ul>
+        <li>Fanshu stores your language and subtitle preferences, daily usage for the free allowance and up to 24 recent diagnostic events on your device. Events such as broadcast status changes and errors include timestamps and help troubleshoot problems. New events replace older ones. Fanshu does not automatically send these records to us.</li>
+        <li>Only when you choose to copy or share subtitles does Fanshu pass the selected text to the system clipboard or the app you select. Clearing history cannot remove copies you have already shared or copied.</li>
+        <li>Depending on your settings, a device backup may include app data. Clearing local history does not delete existing backups. Learn <a href="https://support.apple.com/en-us/108770">what Apple backs up</a>.</li>
+      </ul>
+    </section>
+    <section aria-labelledby="services">
+      <h2 id="services">Language downloads, purchases and this website</h2>
+      <ul>
+        <li>Your device may connect to Apple to download or update speech models and translation packs. Once they are ready, recognition and translation work offline. Apple handles purchases and restores. We do not receive your payment card details.</li>
+        <li>Fanshu has no advertising or third-party analytics SDKs. We do not specifically seek personal information from children under 13.</li>
+        <li>GitHub Pages hosts this website. GitHub logs visitors’ IP addresses for security. See <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">how GitHub Pages handles visitor data</a>. Your browser handles language selection locally.</li>
+      </ul>
+    </section>
+    <section aria-labelledby="contact">
+      <h2 id="contact">Contact us</h2>
+      <p>For privacy questions or to request deletion of information you emailed us, contact <a href="mailto:fanshutranslator@holosoul.cn">fanshutranslator@holosoul.cn</a>. We use your email address and the information you include to respond to your request. Please leave out unrelated recordings or subtitles. We cannot view or erase the history on your device remotely.</p>
+      <p>When we change this policy, we update the text and date on this page.</p>
+    </section>
+  </main>
+  <footer>
+    <a href="./">Fanshu Translator home</a>
+    <a href="./guides/ipad-english.html">iPad translation guide</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-Hant" id="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>隱私權政策 · 番薯翻譯</title>
+<meta name="description" content="語音辨識和翻譯都在你的裝置上進行。螢幕音訊會暫時存放在裝置上。字幕歷史預設開啟，最多保留最近 80 筆，你可以清空紀錄，也可以在停止翻譯後關閉儲存功能。">
+<link rel="canonical" href="https://holosoul-team.github.io/fanshu/zh-Hant/privacy.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://holosoul-team.github.io/fanshu/privacy.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://holosoul-team.github.io/fanshu/zh-Hant/privacy.html">
+<link rel="alternate" hreflang="en" href="https://holosoul-team.github.io/fanshu/en/privacy.html">
+<link rel="alternate" hreflang="ja" href="https://holosoul-team.github.io/fanshu/ja/privacy.html">
+<link rel="alternate" hreflang="ko" href="https://holosoul-team.github.io/fanshu/ko/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://holosoul-team.github.io/fanshu/privacy.html">
+<link rel="icon" href="../icon.png" type="image/png">
+<link rel="stylesheet" href="../privacy.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="../"><img src="../icon.png" width="40" height="40" alt="">番薯翻譯</a>
+    <nav class="languages" aria-label="語言">
+      <a lang="zh-Hans" hreflang="zh-Hans" href="../privacy.html#zh-Hans">简体中文</a>
+      <a lang="zh-Hant" hreflang="zh-Hant" href="#zh-Hant" aria-current="page">繁體中文</a>
+      <a lang="en" hreflang="en" href="../en/privacy.html">English</a>
+      <a lang="ja" hreflang="ja" href="../ja/privacy.html">日本語</a>
+      <a lang="ko" hreflang="ko" href="../ko/privacy.html">한국어</a>
+    </nav>
+  </header>
+  <main>
+    <h1>隱私權政策</h1>
+    <p class="date"><time datetime="2026-12-26">最後更新於 2026 年 12 月 26 日</time></p>
+    <div class="summary">
+      <p>語音辨識和翻譯都在你的裝置上進行。螢幕音訊會暫時存放在裝置上。字幕歷史預設開啟，最多保留最近 80 筆，你可以清空紀錄，也可以在停止翻譯後關閉儲存功能。</p>
+    </div>
+    <nav class="contents" aria-label="本頁內容">
+      <a href="#audio">音訊與權限</a>
+      <a href="#history">清空或關閉歷史</a>
+      <a href="#local">裝置上的資料</a>
+      <a href="#services">外部服務</a>
+      <a href="#contact">聯絡我們</a>
+    </nav>
+    <section aria-labelledby="audio">
+      <h2 id="audio">音訊如何處理</h2>
+      <p>番薯翻譯使用 Apple 提供的裝置端語言資源產生字幕，不會把音訊、螢幕畫面或字幕上傳至伺服器進行辨識或翻譯。無需註冊帳號。</p>
+      <ul>
+        <li><strong>麥克風。</strong>你允許使用麥克風並開始翻譯後，App 會透過麥克風接收周遭的聲音。你可以隨時停止翻譯。若要撤銷權限，請到系統「設定」的「隱私權與安全性」中點選「麥克風」，關閉番薯翻譯的存取權。</li>
+        <li><strong>螢幕音訊。</strong>啟動系統螢幕廣播後，廣播延伸功能只會將其他 App 播放的聲音交給語音辨識功能。它會統計收到的影格與音訊資料區塊數量，不會儲存螢幕畫面，也不會用廣播中的麥克風聲音產生字幕。你可以隨時從控制中心停止廣播。</li>
+        <li><strong>語音辨識權限。</strong>1.1.0 的兩種模式都需要系統語音辨識授權，你可以在系統「設定」的「隱私權與安全性」中管理「語音辨識」權限。1.2.0 使用裝置端辨識，不再要求這項額外授權。</li>
+      </ul>
+      <p>廣播延伸功能透過裝置上的暫存檔將音訊傳給 App。緩衝區寫滿後，新音訊會覆寫舊片段。App 不提供錄音回放，字幕歷史也不會儲存音訊。</p>
+      <p><strong>緩衝區的清理方式依版本而異。</strong>1.1.0 可暫存約 8 秒音訊，廣播結束後可能仍有片段留在檔案中，直到被覆寫或檔案遭移除。1.2.0 最多可暫存約 128 秒尚未讀取的音訊，已讀取的部分會逐步清除，廣播正常結束時會清除其餘部分。若廣播意外中斷，仍可能留有片段。上述秒數表示緩衝區容量，並非自動刪除期限。</p>
+    </section>
+    <section aria-labelledby="history">
+      <h2 id="history">如何清空或關閉字幕歷史</h2>
+      <p>「保留字幕歷史」預設開啟。裝置上最多保留最近 80 筆字幕，包括原文、已有的譯文、語言和時間。超過上限時，最早的紀錄會被取代。停止翻譯或關閉 App 不會自動清空歷史。</p>
+      <ul>
+        <li><strong>只清空現有紀錄。</strong>開啟「字幕歷史」，點選更多選單（…）中的垃圾桶圖示並確認。即使正在搜尋，也會清空全部歷史和目前的字幕預覽。之後的新字幕仍會儲存。</li>
+        <li><strong>停止儲存並清空。</strong>先停止翻譯，再到 App「設定」的「字幕」區域關閉「保留字幕歷史」，如有提示，請確認清空。關閉期間的新字幕不會寫入歷史。還原建議設定會重新開啟這項功能。</li>
+      </ul>
+      <p>清空歷史不會停止音訊擷取。若要停止擷取，請停止翻譯，並確認系統螢幕廣播已結束。</p>
+    </section>
+    <section aria-labelledby="local">
+      <h2 id="local">裝置上的其他資料與分享</h2>
+      <ul>
+        <li>為了記住偏好、計算每日免費用量和排除故障，App 會在裝置上儲存語言與字幕設定、當日用量，以及最近最多 24 筆診斷事件（例如時間、廣播狀態和錯誤）。新事件會取代舊事件。這些紀錄不會自動傳送給我們。</li>
+        <li>只有在你選擇拷貝或分享時，App 才會將所選字幕交給系統剪貼板或你選擇的 App。清空歷史不會刪除已拷貝或分享的副本。</li>
+        <li>依你的備份設定，系統備份可能包含 App 資料。清空裝置上的歷史不會刪除既有備份。請參閱 <a href="https://support.apple.com/zh-tw/108770">Apple 的備份說明</a>。</li>
+      </ul>
+    </section>
+    <section aria-labelledby="services">
+      <h2 id="services">語言套件、購買與網站服務</h2>
+      <ul>
+        <li>首次使用或更新某種語言時，裝置可能需要連上網路，向 Apple 下載語音辨識模型或翻譯語言套件。準備完成後可離線辨識和翻譯。購買和回復購買項目由 Apple 處理，我們不會收到你的付款卡片資料。</li>
+        <li>App 不含廣告或第三方分析 SDK。我們不會特別向未滿 13 歲的兒童蒐集個人資料。</li>
+        <li>本網站由 GitHub Pages 託管。GitHub 基於安全考量會記錄訪客的 IP 位址，詳見 <a href="https://docs.github.com/zh/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages 資料蒐集說明</a>。語言選擇只在瀏覽器內處理。</li>
+      </ul>
+    </section>
+    <section aria-labelledby="contact">
+      <h2 id="contact">聯絡我們</h2>
+      <p>如有隱私權問題，或希望刪除你透過電子郵件提供的資料，請來信至 <a href="mailto:fanshutranslator@holosoul.cn">fanshutranslator@holosoul.cn</a>。我們會收到你的電子郵件地址和你自行提供的內容，用來處理請求。請避免附上無關的字幕或錄音。我們無法遠端查看或清空你裝置上的字幕歷史。</p>
+      <p>政策如有變更，我們會在本頁更新內容和日期。</p>
+    </section>
+  </main>
+  <footer>
+    <a href="../">番薯翻譯官網（簡中）</a>
+    <a href="../guides/ipad-english.html">iPad 離線翻譯指南（簡中）</a>
+  </footer>
+</body>
+</html>
